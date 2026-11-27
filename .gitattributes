@@ -1,0 +1,3 @@
+lua/community.lua       merge=ours
+lua/plugins/astroui.lua merge=ours
+lua/polish.lua          merge=ours
